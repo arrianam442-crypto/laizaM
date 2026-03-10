@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLOVE // No One Dies For Real</title>
+    <style>
+        /* Clove's Ethereal Palette */
+        :root {
+            --clove-purple: #c299ff;
+            --clove-pink: #ff99cc;
+            --clove-dark: #120c1f;
+            --clove-teal: #2de2e6;
+            --clove-shadow: #2a1b3d;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            background-color: var(--clove-dark);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Glitch Header */
+        nav {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(194, 153, 255, 0.3);
+            background: rgba(18, 12, 31, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h1 {
+            font-style: italic;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--clove-purple);
+            text-shadow: 2px 2px var(--clove-teal);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle, var(--clove-shadow) 0%, var(--clove-dark) 100%);
+            position: relative;
+        }
+
+        .hero::before {
+            content: "BUTTERFLY";
+            position: absolute;
+            font-size: 15vw;
+            font-weight: 900;
+            color: rgba(194, 153, 255, 0.03);
+            z-index: 0;
+        }
+
+        .hero-content { z-index: 1; }
+        .hero h2 { font-size: 5rem; text-transform: uppercase; margin-bottom: 0; }
+        .hero p { color: var(--clove-pink); letter-spacing: 5px; font-weight: bold; }
+
+        /* Ability Grid */
+        .abilities {
+            padding: 80px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .ability-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(194, 153, 255, 0.2);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .ability-card:hover {
+            background: rgba(194, 153, 255, 0.1);
+            transform: translateY(-10px);
+            border-color: var(--clove-teal);
+        }
+
+        .ability-card h3 {
+            color: var(--clove-teal);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        /* Death Is Not The End Section */
+        .ultimate-box {
+            margin: 50px 10%;
+            padding: 60px;
+            background: linear-gradient(135deg, var(--clove-shadow), #443163);
+            border-radius: 20px;
+            text-align: center;
+            border-right: 8px solid var(--clove-pink);
+        }
+
+        .tag {
+            background: var(--clove-pink);
+            color: var(--clove-dark);
+            padding: 5px 15px;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: rgba(255,255,255,0.4);
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        .btn-revive {
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: transparent;
+            color: var(--clove-purple);
+            border: 2px solid var(--clove-purple);
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-revive:hover {
+            background: var(--clove-purple);
+            color: var(--clove-dark);
+            box-shadow: 0 0 20px var(--clove-purple);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>CLOVE</h1>
+        <div style="color: var(--clove-pink); font-weight: bold;">CONTROLLER</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h2>GIVE 'EM A FRIGHT</h2>
+            <p>SCOTLAND'S TROUBLEMAKER</p>
+            <button class="btn-revive">Not Dead Yet</button>
+        </div>
+    </header>
+
+    <div class="abilities">
+        <div class="ability-card">
+            <h3>Ruse (E)</h3>
+            <p>Post-death smokes. Keep playing even from the grave.</p>
+        </div>
+        <div class="ability-card">
+            <h3>Meddle (Q)</h3>
+            <p>Decay essence that withers away your enemies' health.</p>
+        </div>
+        <div class="ability-card">
+            <h3>Pick-Me-Up (C)</h3>
+            <p>Absorb life energy from a fallen foe for a speed & health boost.</p>
+        </div>
+        <div class="ability-card">
+            <h3>Not Dead Yet (X)</h3>
+            <p>Defy fate. Resurrect and take your revenge.</p>
+        </div>
+    </div>
+
+    <section class="ultimate-box">
+        <span class="tag">PASSIVE ABILITY</span>
+        <h2>"Death is just a detour."</h2>
+        <p style="margin-top: 20px; opacity: 0.8;">Clove is the first Controller who thrives in the thick of the fight. If they take you down, you're just getting started.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 VALORANT AGENT HUB // A BLINK OF AN EYE
+    </footer>
+
+</body>
+</html>
